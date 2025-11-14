@@ -46,7 +46,120 @@ header {
 }
 
 .background {
-    background-image: url("./assets/background.png");
-    height: 80vh;
+
+    background-image: url(assets/bf6ff490bfadf761cc42abbb6c24819c8c0e23ac.png);
     background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding-left: 200px;
+    height: 300px;
+
+    h1 {
+
+        color: #ffffff;
+        padding-left: 400px;
+        padding-top: 100px;
+    }
+
+    p {
+        color: aliceblue;
+        padding-top: 10px;
+        padding-left: 90px;
+    }
+
+    button {
+
+        margin-left: 420px;
+
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.card1 {
+
+    padding-left: 20px;
+    background-color: #66BB6A;
+    margin-right: 1100px;
+    padding-top: 70px;
+    margin-left: 10px;
+    border-radius: 10px;
+    margin-bottom: 200px;
+
+
+    h3 {
+        padding-left: 100px;
+    }
+
+    button {
+        margin-left: 140px;
+        margin-top: 10px;
+
+        ;
+    }
+
+    img {
+        width: 50vh;
+        height: 30vh;
+
+    }
+}
+
+.card2 {
+    background-color: aqua;
+
+    h4 {
+        padding-left: 100px;
+    }
+
+    p {
+        padding-left: 50px;
+    }
+
+}
+
+.card3 {
+    background-color: crimson;
+
+    igm {
+        width: 30px;
+        height: 20vh;
+    }
+
+
+
+
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+.card4 {
+    background-color: chartreuse;
+
+
+
+
+
+
+
 }

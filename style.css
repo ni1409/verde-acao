@@ -30,4 +30,69 @@ header nav a {
   margin-left: 40px;
   color: #ffffff;
   text-decoration: none;
+}
+
+.background {
+  background-image: url(assets/bf6ff490bfadf761cc42abbb6c24819c8c0e23ac.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  padding-left: 200px;
+  height: 300px;
+}
+.background h1 {
+  color: #ffffff;
+  padding-left: 400px;
+  padding-top: 100px;
+}
+.background p {
+  color: aliceblue;
+  padding-top: 10px;
+  padding-left: 90px;
+}
+.background button {
+  margin-left: 420px;
+}
+
+.card1 {
+  padding-left: 20px;
+  background-color: #66BB6A;
+  margin-right: 1100px;
+  padding-top: 70px;
+  margin-left: 10px;
+  border-radius: 10px;
+  margin-bottom: 200px;
+}
+.card1 h3 {
+  padding-left: 100px;
+}
+.card1 button {
+  margin-left: 140px;
+  margin-top: 10px;
+}
+.card1 img {
+  width: 50vh;
+  height: 30vh;
+}
+
+.card2 {
+  background-color: aqua;
+}
+.card2 h4 {
+  padding-left: 100px;
+}
+.card2 p {
+  padding-left: 50px;
+}
+
+.card3 {
+  background-color: crimson;
+}
+.card3 igm {
+  width: 30px;
+  height: 20vh;
+}
+
+.card4 {
+  background-color: chartreuse;
 }/*# sourceMappingURL=style.css.map */
